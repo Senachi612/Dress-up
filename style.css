@@ -1,0 +1,130 @@
+
+#kisekae-area {
+    border: 2px solid #e0e0e0;
+    margin-bottom: 10px;
+    text-align: center;
+    position: relative;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+}
+#kisekae-area img {
+    width: 50%;
+    height: auto;
+}
+#select-img-area {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 120%;
+}
+.select-img {
+    border: solid 1px #a8a8a8;
+    text-align: center;
+    padding: 10px;
+    width: 50%;
+    margin-right: 5px;
+    cursor: pointer;
+}
+.select-img img {
+    display: none;
+    width: 60%;
+}
+.select-img img:first-child {
+    display: inline-block;
+}
+.select-img:hover {
+    background-color: #e6e6e6;
+    opacity: 0.6;
+}
+.select-img.selected {
+    background-color: #e6e6e6;
+}
+#kisekae-area img {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+}
+#kisekae-area img.base-img {
+    position: relative !important;
+    top: auto;
+    left: auto;
+    transform: none;
+    -webkit-transform: none;
+    -ms-transform: none;
+}
+
+
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Hachi Maru Pop', sans-serif;
+  padding: 1rem;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-family: 'Hachi Maru Pop', sans-serif;
+}
+
+.tab-container {
+  max-width: 600px;
+  margin: auto;
+}
+
+.tab-buttons {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  border-bottom: 2px solid #cccccc;
+}
+
+.tab-button {
+  padding: 0.5rem 1rem;
+  margin-right: 0.25rem;
+  cursor: pointer;
+  border-top-right-radius: 0.5rem;
+  border-top-left-radius: 0.5rem;
+  background-color: #cccccc;
+  position: relative;
+  z-index: 2;
+  border: 2px solid transparent;
+  border-bottom: none;
+}
+
+.tab-button.active {
+  background-color: #fff;
+  border: 2px solid #cccccc;
+  border-bottom: none;
+  margin-bottom: -2px;
+}
+
+.tab-content {
+  display: none;
+  padding: 1rem;
+  border: 2px solid #cccccc;
+  border-top: none;
+  min-height: 200px;
+  border-bottom-right-radius: 0.5rem;
+  border-bottom-left-radius: 0.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+footer {
+  text-align: center;
+  margin-top: 2rem;
+  padding: 1rem 0;
+}
